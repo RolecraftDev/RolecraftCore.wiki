@@ -6,7 +6,7 @@ Rolecraft is an infinitely configurable, hugely extensible, RPG plugin for the M
 
 **Where can I get Rolecraft?**
 
-Information about downloads for the plugin is available on the Downloads page, and on the aforementioned [BukkitDev page](http://dev.bukkit.org/bukkit-plugins/rolecraft).
+Information about downloads for the plugin is available on [the Downloads page](https://github.com/RolecraftDev/RolecraftCore/wiki/Rolecraft-Downloads), and on the aforementioned [BukkitDev page](http://dev.bukkit.org/bukkit-plugins/rolecraft).
 
 **How do I set up Rolecraft?**
 
