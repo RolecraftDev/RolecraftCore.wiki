@@ -1,4 +1,4 @@
-Welcome to Rolecraft's hub of information! Here you'll find detailed information on just about everything related to Rolecraft and its features. Click here to go to the index page.
+Welcome to Rolecraft's hub of information! Here you'll find detailed information on just about everything related to Rolecraft and its features. [Click here to go to the index page](https://github.com/RolecraftDev/RolecraftCore/wiki/Index).
 
 **What is Rolecraft?**
 
