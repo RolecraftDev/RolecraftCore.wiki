@@ -2,7 +2,7 @@ Welcome to Rolecraft's hub of information! Here you'll find detailed information
 
 **What is Rolecraft?**
 
-Rolecraft is an infinitely configurable, hugely extensible, RPG plugin for the Minecraft servers which run the Bukkit modification. Rolecraft is designed to fit the needs of any server owner who wishes to run an RPG-style server, offering mighty guilds, configurable professions, magical spells and an extensive questing system. You can visit the BukkitDev page for Rolecraft [here](http://dev.bukkit.org/bukkit-plugins/rolecraft).
+Rolecraft is an infinitely configurable, hugely extensible, RPG plugin for the Minecraft servers which run [the CraftBukkit server modification](http://bukkit.org). Rolecraft is designed to fit the needs of any server owner who wishes to run an RPG-style server, offering mighty guilds, configurable professions, magical spells and an extensive questing system. You can visit the BukkitDev page for Rolecraft [here](http://dev.bukkit.org/bukkit-plugins/rolecraft).
 
 **Where can I get Rolecraft?**
 
