@@ -1,1 +1,1 @@
-TODO
+If you want to contribute to Rolecraft's source code, the best thing to do is to [fork Rolecraft](https://github.com/RolecraftDev/RolecraftCore/fork), make modifications and then [submit a pull request](https://help.github.com/articles/creating-a-pull-request).
