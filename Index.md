@@ -2,7 +2,7 @@ Here you'll find a listing of all of the pages in the wiki. If you're a server o
 
 | Server Owners | Developers    |
 | ------------- |:-------------:|
-| Home          | [Home](https://github.com/RolecraftDev/RolecraftCore/wiki/Home)|
+| [Home](https://github.com/RolecraftDev/RolecraftCore/wiki/Home)| [Home](https://github.com/RolecraftDev/RolecraftCore/wiki/Home)|
 | col 2 is      | centered      |
 | zebra stripes | are neat      |
 
