@@ -2,7 +2,7 @@ If you are planning on writing plugins which hook into Rolecraft - 'addons', as 
 
 **JavaDocs**
 
-To write addons, you will need the JavaDocs - these are currently hosted [here](http://rolecraftdev.github.com/RolecraftCore).
+To write addons, you will need the JavaDocs - these are currently hosted [here](http://rolecraftdev.github.com/RolecraftCore/apidocs).
 
 Rolecraft does not have a separate API, and it probably never will. To hook into Rolecraft, there are a few select classes within the main plugin which you will probably find useful, depending on what you're trying to do. Here are some example usages:
 
