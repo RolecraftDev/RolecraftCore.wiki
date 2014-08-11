@@ -14,6 +14,7 @@ There are strict guidelines you must follow if you wish to get your pull request
 * Don't put one line of code on the same line as an if or else statement.
 * Don't add more dependencies to the plugin without checking to see if it's OK first. We don't want too many.
 * Don't add yourself to the `authors` section of the plugin.yml if you wrote 2 lines of code. You can do this if you write a couple of thousand lines of code (not including formatting changes).
+* When you create a pull request, squash (`git squash`) commits. If your pull request is one major change across three commits, merge them into one. If it's several very different changes, however, have one commit for each major change.
 
 Here is an example of well formatted code:
 
