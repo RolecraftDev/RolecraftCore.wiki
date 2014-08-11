@@ -3,6 +3,7 @@ Here you'll find a listing of all of the pages in the wiki.
 **Information for Everyone**
 * **[Home - Basic information about Rolecraft](https://github.com/RolecraftDev/RolecraftCore/wiki/Home)**
 * **[Downloads - Downloads for Rolecraft](https://github.com/RolecraftDev/RolecraftCore/wiki/Rolecraft-Downloads)**
+* **[Issues - Reporting issues with Rolecraft](https://github.com/RolecraftDev/RolecraftCore/wiki/Reporting-Issues)**
 * **[Contributors - The awesome people who helped make Rolecraft](https://github.com/RolecraftDev/RolecraftCore/wiki/Rolecraft-Contributors)**
 * **[License - Licensing information for Rolecraft](https://github.com/RolecraftDev/RolecraftCore/wiki/Rolecraft-License)**
 
