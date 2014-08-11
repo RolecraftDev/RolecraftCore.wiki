@@ -10,4 +10,4 @@ Here you'll find a listing of all of the pages in the wiki.
 * **[Setup & Configuration - How to get started](https://github.com/RolecraftDev/RolecraftCore/wiki/Setup-and-Configuration)**
 
 **Information for Developers**
-* **[Contributing to Rolecraft](https://github.com/RolecraftDev/RolecraftCore/wiki/Making-Contributions)**
+* **[Contributing - How to contribute to Rolecraft](https://github.com/RolecraftDev/RolecraftCore/wiki/Making-Contributions)**
