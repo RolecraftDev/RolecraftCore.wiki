@@ -10,7 +10,7 @@ Information about downloads for the plugin is available on the Downloads page, a
 
 **How do I set up Rolecraft?**
 
-That depends on your needs. If you wish, you can run Rolecraft with no modifications to any configuration or anything, but it is likely that most people will wish to change various settings to fit their vision of how their server should work. Information about setting up and customising the plugin is available on the Setup and Configuration page.
+That depends on your needs. If you wish, you can run Rolecraft with no modifications to any configuration or anything, but it is likely that most people will wish to change various settings to fit their vision of how their server should work. Information about setting up and customising the plugin is available on [the Setup and Configuration page](https://github.com/RolecraftDev/RolecraftCore/wiki/Setup-and-Configuration).
 
 **Who made Rolecraft?**
 
