@@ -22,4 +22,4 @@ The [Rolecraft plugin](https://github.com/RolecraftDev/RolecraftCore) was writte
 The [web component of Rolecraft](https://github.com/RolecraftDev/rcweb) was written by:
 * [LaughingQuoll](https://github.com/LaughingQuoll)
 
-A full list of contributors to Rolecraft code is available on the Contributors page.
+A full list of contributors to Rolecraft code is available on [the Contributors page](https://github.com/RolecraftDev/RolecraftCore/wiki/Rolecraft-Contributors).
