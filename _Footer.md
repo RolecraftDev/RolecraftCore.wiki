@@ -1,1 +1,1 @@
-(c) 2014 RolecraftDev. Rolecraft is licensed under the Creative Commons Attribution-NonCommercial-NoDerivs 3.0 Unported License. For a copy of this license, see http://creativecommons.org/licenses/by-nc-nd/3.0
+(c) 2014 RolecraftDev. Rolecraft is licensed under the Creative Commons Attribution-NonCommercial-NoDerivs 3.0 Unported License. To see the license, see http://creativecommons.org/licenses/by-nc-nd/3.0
