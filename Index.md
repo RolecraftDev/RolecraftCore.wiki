@@ -12,3 +12,4 @@ Here you'll find a listing of all of the pages in the wiki.
 
 **Information for Developers**
 * **[Contributing - How to contribute to Rolecraft](https://github.com/RolecraftDev/RolecraftCore/wiki/Making-Contributions)**
+* **[Addons - How to write plugins which hook into Rolecraft](https://github.com/RolecraftDev/RolecraftCore/wiki/Writing-Addons)**
