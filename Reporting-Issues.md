@@ -1,1 +1,1 @@
-TODO
+Rolecraft's source is public, meaning that anybody can read through it, and suggest or make changes. If you see a problem in the source, or experience an error while running Rolecraft on your server, report it on [the issue tracker](https://github.com/RolecraftDev/RolecraftCore/issues). If you're a developer and think you can fix it yourself, see [the page dedicated to Making Contributions](https://github.com/RolecraftDev/RolecraftCore/wiki/Making-Contributions).
