@@ -1,1 +1,1 @@
-TODO
+Rolecraft can be downloaded from [the BukkitDev page](http://dev.bukkit.org/bukkit-plugins/rolecraft). We may in the future provide somewhere to get bleeding builds, but currently that isn't the case.
