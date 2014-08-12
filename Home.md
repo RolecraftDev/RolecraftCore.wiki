@@ -14,12 +14,12 @@ That depends on your needs. If you wish, you can run Rolecraft with no modificat
 
 **Who made Rolecraft?**
 
-The [Rolecraft plugin](https://github.com/RolecraftDev/RolecraftCore) was written by:
+The [Rolecraft plugin](https://github.com/RolecraftDev/RolecraftCore) is developed by:
 * [DziNeIT](https://github.com/DziNeIT)
 * [mythbusterma](https://github.com/mythbusterma)
 * [TraksAG](https://github.com/TraksAG)
 
-The [web component of Rolecraft](https://github.com/RolecraftDev/rcweb) was written by:
+The [web component of Rolecraft](https://github.com/RolecraftDev/rcweb) is developed by:
 * [LaughingQuoll](https://github.com/LaughingQuoll)
 
 A full list of contributors to Rolecraft code is available on [the Contributors page](https://github.com/RolecraftDev/RolecraftCore/wiki/Rolecraft-Contributors).
