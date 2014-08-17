@@ -12,6 +12,6 @@ This is something you will probably need for all use cases. To obtain the Rolecr
 
 On an older build of Bukkit / CraftBukkit, call the method `Bukkit.getPluginManager().getPlugin("RolecraftCore);` to obtain the object. Note that with this method you will have to cast the result to the RolecraftCore type.
 
-**Creating or modifying professions**
+**Working with Professions**
 
-**This article is a work in progress, and will be expanded**
+For tutorials on how to work with professions, go [here](https://github.com/RolecraftDev/RolecraftCore/wiki/Writing-Addons-(Working-with-Professions)).
