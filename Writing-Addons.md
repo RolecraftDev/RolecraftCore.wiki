@@ -15,3 +15,7 @@ On an older build of Bukkit / CraftBukkit, call the method `Bukkit.getPluginMana
 **Working with Professions**
 
 For tutorials on how to work with professions, go [here](https://github.com/RolecraftDev/RolecraftCore/wiki/Writing-Addons-(Working-with-Professions)).
+
+**Working with Guilds**
+
+For tutorials on how to work with guilds, go [here](https://github.com/RolecraftDev/RolecraftCore/wiki/Writing-Addons-(Working-with-Guilds)).
