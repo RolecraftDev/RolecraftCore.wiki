@@ -19,3 +19,7 @@ For tutorials on how to work with professions, go [here](https://github.com/Role
 **Working with Guilds**
 
 For tutorials on how to work with guilds, go [here](https://github.com/RolecraftDev/RolecraftCore/wiki/Writing-Addons-(Working-with-Guilds)).
+
+**Spells**
+
+For tutorials on creating and working with spells, go [here](https://github.com/RolecraftDev/RolecraftCore/wiki/Writing-Addons-(Spells))
