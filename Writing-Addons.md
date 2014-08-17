@@ -18,11 +18,11 @@ Rolecraft provides lots of events for developers to listen for and manipulate. F
 
 **Working with Professions**
 
-For tutorials on how to work with Rolecraft's profession system, including creating professions or editing the rules of a profession(s), go [here](https://github.com/RolecraftDev/RolecraftCore/wiki/Writing-Addons-(Working-with-Professions)).
+For tutorials on how to work with Rolecraft's profession system, including creating professions or editing the rules of a profession(s), go [here](https://github.com/RolecraftDev/RolecraftCore/wiki/Writing-Addons-(Professions)).
 
 **Working with Guilds**
 
-For tutorials on how to work with guilds, including creating and modifying a guild(s), go [here](https://github.com/RolecraftDev/RolecraftCore/wiki/Writing-Addons-(Working-with-Guilds)).
+For tutorials on how to work with guilds, including creating and modifying a guild(s), go [here](https://github.com/RolecraftDev/RolecraftCore/wiki/Writing-Addons-(Guilds)).
 
 **Spells**
 
