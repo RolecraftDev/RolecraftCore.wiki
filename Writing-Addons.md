@@ -12,6 +12,10 @@ This is something you will probably need for all use cases. To obtain the Rolecr
 
 On an older build of Bukkit / CraftBukkit, call the method `Bukkit.getPluginManager().getPlugin("RolecraftCore);` to obtain the object. Note that with this method you will have to cast the result to the RolecraftCore type.
 
+**Rolecraft Events**
+
+Rolecraft provides lots of events for developers to listen for and manipulate. For a listing of these events, see the events package in the JavaDocs (link above).
+
 **Working with Professions**
 
 For tutorials on how to work with professions, go [here](https://github.com/RolecraftDev/RolecraftCore/wiki/Writing-Addons-(Working-with-Professions)).
