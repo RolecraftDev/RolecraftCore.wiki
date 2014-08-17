@@ -1,4 +1,4 @@
-As a developer, if you want to contribute to Rolecraft's source code, the best thing to do is to [fork Rolecraft](https://github.com/RolecraftDev/RolecraftCore/fork), make modifications and then [submit a pull request](https://help.github.com/articles/creating-a-pull-request). In general, you can get an idea of what needs doing by looking at [the issues page](https://github.com/RolecraftDev/RolecraftCore/issues). Here you'll find things that need fixing and doing.
+As a developer, if you want to contribute to Rolecraft's source code, the best thing to do is to [fork Rolecraft](https://github.com/RolecraftDev/RolecraftCore/fork), make modifications and then [submit a pull request](https://help.github.com/articles/creating-a-pull-request). In general, you can get an idea of what needs doing by looking at [the issues page](https://github.com/RolecraftDev/RolecraftCore/issues). Here you'll find things that need fixing and doing. For a list of contributors, go [here](https://github.com/RolecraftDev/RolecraftCore/wiki/Rolecraft-Contributors)
 
 ### Guidelines
 
