@@ -49,7 +49,7 @@ Here is an example of well formatted code, however if the code you wrote require
                 switch (plugin.getName()) {
                     // Rolecraft is special, treat it as such!
                     case "RolecraftCore":
-                        final RolecraftCore rc = (RolecraftCore)plugin;
+                        final RolecraftCore rc = (RolecraftCore) plugin;
 
                         System.out.println("Oh no!");
                         break;
