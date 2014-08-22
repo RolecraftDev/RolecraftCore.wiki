@@ -8,7 +8,7 @@ There are strict guidelines you must follow if you wish to get your pull request
 * Try to write JavaDocs where possible.
 * Comments are always appreciated.
 * If you create a new file, remember to run `mvn clean` to add the license headers.
-* Don't use `@author` tags in your JavaDocs. Otherwise, use as much detail as possible (e.g. @link).
+* Don't use `@author` tags in your JavaDocs. Otherwise, use as much detail as possible (e.g. `@link`, `@code`).
 * Use final modifiers whenever possible unless it's ridiculous to do so.
 * Braces stay on the same line, as do extends and implements keywords.
 * Never miss out braces for a single line of code.
@@ -29,10 +29,12 @@ Here is an example of well formatted code, however if the code you wrote require
      * Check whether the given plugin has been enabled and if it 
      * hasn't, try to enable it.
      *
-     * @param plugin - the plugin that should be checked and
-     *        enabled when it is not.
-     * @return <code>true</code> if the given plugin is already 
-     *         enabled or has been enabled.
+     * @param plugin the plugin that should be checked and
+     *        enabled when it is not
+     * @return {@code true} if the given plugin is already enabled
+     *         or has been enabled
+     * @throws ReallyLongExceptionWhichNeedsLineWrapping if a line
+     *         doesn't have proper line-wrapping
      */
     public boolean checkEnabled(final JavaPlugin plugin)
             throws ReallyLongExceptionWhichNeedsLineWrapping {
