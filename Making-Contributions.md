@@ -29,7 +29,7 @@ Here is an example of well formatted code, however if the code you wrote require
      * Check whether the given plugin has been enabled and if it 
      * hasn't, try to enable it.
      *
-     * @param plugin The plugin that should be checked and
+     * @param plugin the plugin that should be checked and
      *        enabled when it is not
      * @return {@code true} if the given plugin is already enabled
      *         or has been enabled
