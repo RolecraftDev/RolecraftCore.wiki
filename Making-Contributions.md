@@ -47,15 +47,15 @@ Here is an example of well formatted code, however if the code you wrote require
                 return true;
             } catch (Exception e) {
                 switch (plugin.getName()) {
-                    // Rolecraft is special, treat it as such!
-                    case "RolecraftCore":
-                        final RolecraftCore rc = (RolecraftCore) plugin;
+                // Rolecraft is special, treat it as such!
+                case "RolecraftCore":
+                    final RolecraftCore rc = (RolecraftCore) plugin;
 
-                        System.out.println("Oh no!");
-                        break;
-                    default:
-                        System.out.println("Nobody cares!");
-                        break;
+                    System.out.println("Oh no!");
+                    break;
+                default:
+                    System.out.println("Nobody cares!");
+                    break;
                 }
             }
         }
