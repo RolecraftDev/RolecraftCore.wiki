@@ -9,6 +9,7 @@ There are strict guidelines you must follow if you wish to get your pull request
 * If you create a file, run `mvn clean` to add license headers.
 * Use as much detail as possible in JavaDocs (e.g. `@link`, `@code`).
 * Use final modifiers when something shouldn't change.
+* Use @Nonnull / @Nullable in methods which could be called externally.
 * Braces stay on the same line.
 * Don't miss out braces for a single line.
 * Don't put one liners on the same line as if/else statements.
