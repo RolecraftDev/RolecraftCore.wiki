@@ -3,19 +3,17 @@ As a developer, if you want to contribute to Rolecraft's source code, the best t
 ### Guidelines
 
 There are strict guidelines you must follow if you wish to get your pull request to Rolecraft accepted. Here is a list of them:
-* Use spaces in code, never tabs.
-* 80 character line wrapping for code.
-* Try to write JavaDocs where possible.
-* Comments are always appreciated.
-* If you create a new file, remember to run `mvn clean` to add the license headers.
-* Don't use `@author` tags in your JavaDocs. Otherwise, use as much detail as possible (e.g. `@link`, `@code`).
-* Use final modifiers whenever possible unless it's ridiculous to do so.
-* Braces stay on the same line, as do extends and implements keywords.
-* Never miss out braces for a single line of code.
-* Don't put one line of code on the same line as an if or else statement.
-* Don't add more dependencies to the plugin without checking to see if it's OK first. We don't want too many.
-* Don't add yourself to the `authors` section of the plugin.yml if you wrote 2 lines of code. You can do this if you write a couple of thousand lines of code (not including formatting changes).
-* When you create a pull request, squash (`git squash`) commits. If your pull request is one major change across three commits, merge them into one. If it's several very different changes, however, have one commit for each major change.
+* Use spaces, not tabs.
+* 80 character line wrapping.
+* Write JavaDocs where possible, comments are appreciated.
+* If you create a file, run `mvn clean` to add license headers.
+* Use as much detail as possible in JavaDocs (e.g. `@link`, `@code`).
+* Use final modifiers when something shouldn't change.
+* Braces stay on the same line.
+* Don't miss out braces for a single line.
+* Don't put one liners on the same line as if/else statements.
+* Don't add dependencies without checking to see if it's OK first.
+* When you create a pull request, squash commits. If your pull request is one big change across commits, merge them to one. If it's several different changes, have one commit for each big change.
 
 Here is an example of well formatted code, however if the code you wrote requires formatting rules not shown here, reference one of the already written classes.
 
