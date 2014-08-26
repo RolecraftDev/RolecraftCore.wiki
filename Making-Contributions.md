@@ -35,15 +35,16 @@ Here is an example of well formatted code, however if the code you wrote require
      * @throws ReallyLongExceptionWhichNeedsLineWrapping if a line
      *         doesn't have proper line-wrapping
      */
-    public boolean checkEnabled(final JavaPlugin plugin)
+    @Nullable
+    public Result checkEnabled(@Nonnull final JavaPlugin plugin)
             throws ReallyLongExceptionWhichNeedsLineWrapping {
         if (plugin.isEnabled()) {
             System.out.println("The plugin is enabled");
-            return true;
+            return null;
         } else {
             try {
                 plugin.getPluginLoader().enablePlugin(plugin);
-                return true;
+                return Result.ENABLED;
             } catch (Exception e) {
                 switch (plugin.getName()) {
                     // Rolecraft is special, treat it as such!
@@ -58,7 +59,7 @@ Here is an example of well formatted code, however if the code you wrote require
                 }
             }
         }
-        return false;
+        return Result.ENABLE_FAILED;
     }
 
 And here is an example of (extremely) badly formatted code:
@@ -66,7 +67,7 @@ And here is an example of (extremely) badly formatted code:
     private final int theMagicNumberOne = 1; //2
     private int two                     = 2; //2
     
-    public void checkEnabled ( JavaPlugin plugin) throws
+    public Result checkEnabled ( JavaPlugin plugin) throws
     ReallyLongExceptionWhichNeedsLineWrapping{
         if(plugin.isEnabled()) System.out.println("The plugin is enabled");
         else
@@ -86,4 +87,5 @@ And here is an example of (extremely) badly formatted code:
                 }
             }
         }
+        return null;
     }
