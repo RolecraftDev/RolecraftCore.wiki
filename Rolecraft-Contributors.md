@@ -3,5 +3,5 @@
 * [mythbusterma](https://github.com/mythbusterma)
 
 **Contributors**
-* [TraksAG]
+* TraksAG
 * [Stealth2800](https://github.com/Stealth2800)
