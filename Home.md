@@ -2,7 +2,7 @@ Welcome to Rolecraft's hub of information! Here you'll find detailed information
 
 **What is Rolecraft?**
 
-Rolecraft is an infinitely configurable, hugely extensible, RPG plugin for the Minecraft servers which run [the CraftBukkit server modification](http://bukkit.org). Rolecraft is designed to fit the needs of any server owner who wishes to run an RPG-style server, offering mighty guilds, configurable professions, magical spells and an extensive questing system. You can visit the BukkitDev page for Rolecraft [here](http://dev.bukkit.org/bukkit-plugins/rolecraft).
+Rolecraft is an infinitely configurable, hugely extensible, RPG plugin for the Minecraft servers which run [Bukkit](http://bukkit.org). Rolecraft is designed to fit the needs of any server owner who wishes to run an RPG-style server, offering mighty guilds, configurable professions and magical spells in the current version, with an extensive questing system, dungeons, karma and more coming in future releases. You can visit the BukkitDev page for Rolecraft [here](http://dev.bukkit.org/bukkit-plugins/rolecraft).
 
 **Where can I get Rolecraft?**
 
@@ -14,12 +14,8 @@ That depends on your needs. If you wish, you can run Rolecraft with no modificat
 
 **Who made Rolecraft?**
 
-The [Rolecraft plugin](https://github.com/RolecraftDev/RolecraftCore) is developed by:
+The [Rolecraft plugin](https://github.com/RolecraftDev/RolecraftCore) is currently developed by:
 * [DziNeIT](https://github.com/DziNeIT)
 * [mythbusterma](https://github.com/mythbusterma)
-* [TraksAG](https://github.com/TraksAG)
-
-The [web component of Rolecraft](https://github.com/RolecraftDev/rcweb) is developed by:
-* [LaughingQuoll](https://github.com/LaughingQuoll)
 
 A full list of contributors to Rolecraft code is available on [the Contributors page](https://github.com/RolecraftDev/RolecraftCore/wiki/Rolecraft-Contributors).
